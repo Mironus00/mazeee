@@ -1,0 +1,13 @@
+/build/
+/maze_escape
+/maze_escape.exe
+/actual.txt
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+*.ilk
+.vs/
+.vscode/
+__pycache__/
